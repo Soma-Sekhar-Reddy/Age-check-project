@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Job Application</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="page">
+
+        <!-- Left Side -->
+        <section class="left">
+
+            <div class="welcome">
+                <h1>Welcome!</h1>
+
+                <p>
+                    Welcome to the Job Application Portal.
+                    Fill in the following details to apply
+                    for the job.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- Right Side -->
+        <section class="application">
+
+            <form class="container" id="applicationForm">
+
+                <h1>Job Application</h1>
+
+                <label for="name">Name:</label>
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter your name"
+                >
+
+                <label for="email">Email:</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="example@gmail.com"
+                >
+
+                <label for="age">Enter Age:</label>
+                <input
+                    type="number"
+                    id="age"
+                    placeholder="Enter your age"
+                >
+
+                <button type="submit">
+                    Submit
+                </button>
+
+                <p id="message"></p>
+
+            </form>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

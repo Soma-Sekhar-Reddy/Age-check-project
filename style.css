@@ -1,0 +1,176 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #f2f4f7;
+}
+
+.page {
+    min-height: 100vh;
+    display: flex;
+}
+
+
+/* LEFT SIDE */
+
+.left {
+    width: 50%;
+    background-color: #2563eb;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 50px;
+}
+
+.welcome {
+    color: white;
+    max-width: 450px;
+}
+
+.welcome h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.welcome p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+
+/* RIGHT SIDE */
+
+.application {
+    width: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px;
+}
+
+
+/* FORM */
+
+.container {
+    width: 100%;
+    max-width: 450px;
+
+    background-color: white;
+
+    padding: 40px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.container h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+/* LABEL */
+
+.container label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: bold;
+}
+
+
+/* INPUT */
+
+.container input {
+    width: 100%;
+
+    padding: 12px;
+
+    margin-bottom: 20px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 6px;
+
+    font-size: 16px;
+}
+
+.container input:focus {
+    outline: none;
+
+    border-color: #2563eb;
+}
+
+
+/* BUTTON */
+
+.container button {
+    width: 100%;
+
+    padding: 13px;
+
+    background-color: #2563eb;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 25px;
+
+    font-size: 17px;
+
+    cursor: pointer;
+}
+
+.container button:hover {
+    background-color: #1d4ed8;
+}
+
+
+/* MESSAGE */
+
+#message {
+    text-align: center;
+
+    margin-top: 20px;
+
+    font-weight: bold;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .page {
+        flex-direction: column;
+    }
+
+    .left,
+    .application {
+        width: 100%;
+    }
+
+    .left {
+        min-height: 40vh;
+    }
+
+    .welcome h1 {
+        font-size: 40px;
+    }
+
+    .welcome p {
+        font-size: 17px;
+    }
+}
